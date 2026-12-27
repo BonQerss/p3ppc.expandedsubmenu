@@ -16,10 +16,6 @@
   "IsLibrary": false,
   "ReleaseMetadataFileName": "p3ppc.expandedsubmenu.ReleaseMetadata.json",
   "PluginData": {
-    "GameBanana": {
-      "ItemType": "Mod",
-      "ItemId": 0
-    },
     "GitHubDependencies": {
       "IdToConfigMap": {
         "crifs.v2.hook": {
@@ -127,7 +123,7 @@
       "UserName": "BonQerss",
       "RepositoryName": "p3ppc.expandedsubmenu",
       "UseReleaseTag": true,
-      "AssetFileName": "Mod.zip"
+      "AssetFileName": "p3ppc.expandedsubmenu*.7z"
     },
     "GameBananaDependencies": {
       "IdToConfigMap": {
